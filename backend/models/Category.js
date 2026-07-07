@@ -18,9 +18,8 @@ const categorySchema = new mongoose.Schema({
 });
 
 // Create category slug from the name
-categorySchema.pre('save', function (next) {
+categorySchema.pre('save', function () {
     this.slug = this.name.toLowerCase().split(' ').join('-');
-    next();
 });
 
 module.exports = mongoose.model('Category', categorySchema);

@@ -1,0 +1,15 @@
+{
+  "name": "free-library-root",
+  "version": "1.0.0",
+  "description": "Root orchestrator for Free Library full-stack application",
+  "scripts": {
+    "seed": "cross-env NODE_PATH=backend/node_modules node seed.js",
+    "server": "npm start --prefix backend",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3"
+  }
+}
